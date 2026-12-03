@@ -1,0 +1,21 @@
+{
+	"name": "MMM-HebCal-Holidays",
+  "version": "1.0.0",
+  "description": "HebCal-Holidays for MagicMirror2",
+  "repository": {
+		"type": "git",
+		"url": "git+https://github.com/glissak/MMM-HebCal-Holidays.git"
+  },
+  "keywords": [
+    "MagicMirror",
+    "HebCal-Holidays",
+    "Hebrew",
+    "Jewish"
+  ],
+  "author": "glissak",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/glissak/MMM-HebCal-Holidays/issues"
+  },
+  "homepage": "https://github.com/glissak/MMM-HebCal-Holidays#readme"
+}
