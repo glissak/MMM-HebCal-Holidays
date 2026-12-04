@@ -26,7 +26,6 @@ Module.register("MMM-HebCal-Holidays", {
         this.CandleLightsData = {};
         this.loaded = false;
         this.scheduleUpdate(this.config.initialLoadDelay);
-        this.sound = null;
     },
 
     getDom: function () {
@@ -61,19 +60,6 @@ Module.register("MMM-HebCal-Holidays", {
 
     	wrapper.innerHTML = HTML + "</table>";
     	return wrapper;
-    },
-    getSoundToPlay: function (timeSpan) {
-    	for (var i=0; i<this.config.sounds.length; i++)
-    		if (this.config.sounds[i].minutsBefore == Math.floor(timeSpan.asMinutes()) && Math.floor(timeSpan.seconds()) <= 1)
-    			return new Audio(this.config.sounds[i].audioFile);
-
-    	return null;
-    },
-    playSound: function (sound) {
-   		if (sound != undefined && sound != null && (this.sound == null || this.sound.paused)) {
-   			this.sound = sound;
-   			this.sound.play();
-   		}
     },
 
     updateData: function () {
