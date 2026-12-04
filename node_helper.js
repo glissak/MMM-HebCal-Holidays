@@ -19,7 +19,6 @@ module.exports = NodeHelper.create({
 
 			// fetch is built into Node; "request" and "valid-url" are no longer shipped with MagicMirror
 			var self = this;
-			console.log("Getting Data From: " + payload.config.url);
 			fetch(payload.config.url)
 				.then(function (res) { return res.text(); })
 				.then(function (body) { self.sendSocketNotification("HEBCALHOLIDAYS_SET", { error: null, body: body }); })
